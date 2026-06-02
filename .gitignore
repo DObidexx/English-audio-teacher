@@ -1,0 +1,63 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# dependencies
+/node_modules
+/.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# testing
+/coverage
+
+# next.js
+/.next/
+/out/
+
+# production
+/build
+
+# misc
+.DS_Store
+*.pem
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# env files (can opt-in for committing if needed)
+.env*
+
+# vercel
+.vercel
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+*.egg-info/
+dist/
+test.db
+
+# Claude Code
+.claude/
+openpi/
+openpi.tar.gz
+README_VLA_DEPLOYMENT.md
+
+# Unrelated project files
+experiments/
+finish_setup.sh
+setup_remote.sh
+humanoid.png
+trajectory.png
+pi0.5_VLA_完整部署与实验指南.md
